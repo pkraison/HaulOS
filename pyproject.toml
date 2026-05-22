@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "haulos"
+version = "0.1.0"
+description = "Minimal in-memory mission router MVP"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.110,<1.0",
+    "pydantic>=2.7,<3.0",
+    "uvicorn>=0.29,<1.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4,<9.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
