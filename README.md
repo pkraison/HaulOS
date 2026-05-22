@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./33605678-6bb4-4c35-82a7-4dba2790ef2f.png" alt="HaulOS logo" width="420">
+  <img src="./assets/pictures/33605678-6bb4-4c35-82a7-4dba2790ef2f.png" alt="HaulOS logo" width="420">
 </p>
 
 # HaulOS Mission Router MVP
